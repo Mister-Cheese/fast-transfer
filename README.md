@@ -1,4 +1,4 @@
-# Fast Transfer 1.0.0 — beta candidate (runtime unverified)
+# Fast Transfer 1.0.0 - Beta Candidate
 Minecraft Java Edition 1.16.5, Forge 36.2.x (target 36.2.39), Java 8. No additional mod libraries. Install the JAR in `mods/` and restart. For multiplayer put it on the server and clients; server-only negotiation has not been tested. No new blocks, recipes, registries, networking or save data.
 
 ## Configuration
