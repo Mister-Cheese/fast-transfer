@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[36,37)"
+license="MIT"
+[[mods]]
+modId="fasttransfer"
+version="1.0.0"
+displayName="Fast Transfer"
+description='''Faster vanilla hoppers, dispensers and droppers. One game tick by default; no setup or dependencies beyond Forge.'''
+[[dependencies.fasttransfer]]
+modId="forge"
+mandatory=true
+versionRange="[36.2.0,37)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.fasttransfer]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.16.6)"
+ordering="NONE"
+side="BOTH"

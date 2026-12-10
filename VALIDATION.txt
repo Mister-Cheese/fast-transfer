@@ -1,0 +1,28 @@
+# Fast Transfer 1.0.0 â€” validation record
+
+Validation date: 2026-12-10.
+
+## Artifact
+
+- Minecraft Java Edition 1.16.5; Forge 36.2.39; Temurin Java 8 (1.8.0_514).
+- Runtime-tested distribution JAR SHA-256:
+  `543a9c5463a99f0bde26d189dbb48a03e028ed878d612c597a65250d4ad0dac2`.
+- Original build environment: offline rebuild byte-identical to the distribution artifact.
+- Windows cross-check (JDK 25): all eight uncompressed JAR entries, including compiled classes, matched the tested artifact by SHA-256. ZIP ordering/compression differed, so the archive checksum is not guaranteed across platforms.
+- No additional mod dependencies.
+
+## Results
+
+- 25 Java logic assertions; 17 synthetic JavaScript transformer assertions.
+- Real Forge/Minecraft SRG class transformations with Nashorn and ASM BasicVerifier passed.
+- Dedicated server startup, config generation, and graceful shutdown (exit code 0) passed.
+- Live initial activation window: 20 game ticks, 20 hopper transfers, 19 dropper transfers, 19 dispenser operations.
+- Live steady-state window: 5 ticks warm-up, then 20 game ticks; all three transferred or dispensed 20 items.
+- Initial test: all 64 source items accounted for in each mechanism. Hopper locking preserved.
+- A queued dispenser/dropper operation may execute after power removal; no continued repeat observed.
+- Fully saturated destination inventories: hopper and dropper retained all 64 source items after 40 ticks.
+- Server ran for approximately 165 seconds before graceful shutdown.
+
+## Limitations
+
+Integrated single-player, multiplayer negotiation, alternate Forge versions, live non-default config behavior, extended stress testing, and third-party modpack compatibility have not been established. The release is a beta. The offline compiler stubs are not bundled in the mod. This record is a sanitized summary, not the raw server log.
